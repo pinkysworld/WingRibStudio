@@ -266,3 +266,5 @@ figcaption{font-size:12px;display:block;margin-top:15px}
 .soon{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px dashed var(--green);border-radius:10px;color:var(--green);font-size:14px;font-weight:650}
 .language-note img{display:block;margin-top:18px}
 @media(max-width:900px){.feature-grid[style]{grid-template-columns:1fr!important}.showcase div[style*="repeat(2"]{grid-template-columns:1fr!important}}
+.store-status{display:inline-flex;align-items:center;gap:10px;font-weight:650;color:var(--ink);margin:0}
+.store-status:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--gold)}
